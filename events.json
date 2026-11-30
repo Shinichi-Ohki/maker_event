@@ -4,32 +4,6 @@
   "updated_at": "2026-11-09T22:50:00.376003+09:00",
   "events": [
     {
-      "id": "faf6ba0e899b",
-      "name": "ながおかAIクリエイターズマーケット",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "date_text": "11/28-11/29",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "長岡(新潟)",
-      "venue": "米百俵プレイス ミライエ長岡",
-      "url": "https://nagaoka-jinruinomirai.jp/",
-      "x_url": null
-    },
-    {
-      "id": "731e463a02de",
-      "name": "伊勢ギーク・フェア 2026",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_text": "11/29",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "伊勢(三重)",
-      "venue": "生涯学習センターいせトピア ふれあい広場・絵画室",
-      "url": "https://igfaire.office-kuma.com/",
-      "x_url": "https://x.com/igfaire"
-    },
-    {
       "id": "fcbd4256f531",
       "name": "Ogaki Mini Maker Faire 2026",
       "start_date": "2026-12-05",

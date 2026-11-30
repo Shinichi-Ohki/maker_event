@@ -4,25 +4,6 @@ PRODID:-//shinichi-ohki//Maker Event Generator//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:メイカーイベント一覧 (Upcoming Maker Events)
 BEGIN:VEVENT
-UID:faf6ba0e899b@shinichi-ohki.github.io
-DTSTAMP:20261109T135000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:ながおかAIクリエイターズマーケット
-URL:https://nagaoka-jinruinomirai.jp/
-LOCATION:米百俵プレイス ミライエ長岡\, 長岡(新潟)\, Japan
-END:VEVENT
-BEGIN:VEVENT
-UID:731e463a02de@shinichi-ohki.github.io
-DTSTAMP:20261109T135000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:伊勢ギーク・フェア 2026
-URL:https://igfaire.office-kuma.com/
-LOCATION:生涯学習センターいせトピア ふれあい広場・絵
- 画室\, 伊勢(三重)\, Japan
-END:VEVENT
-BEGIN:VEVENT
 UID:fcbd4256f531@shinichi-ohki.github.io
 DTSTAMP:20261109T135000Z
 DTSTART;VALUE=DATE:20261205
