@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-11-09T22:50:00.376003+09:00",
+  "updated_at": "2026-12-01T17:35:01.298022+09:00",
   "events": [
     {
       "id": "fcbd4256f531",
@@ -145,6 +145,19 @@
       "venue": "都立産業貿易センター 浜松町館 4階",
       "url": "https://event.keyket.jp/tokyo-2027/teaser",
       "x_url": "https://x.com/keyket_jp"
+    },
+    {
+      "id": "1f13769af51b",
+      "name": "NT函館 2027",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-03",
+      "date_text": "2027/05/02-2027/05/03",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "函館(北海道)",
+      "venue": "函館市地域交流まちづくりセンター",
+      "url": "https://x.com/nthakodate/status/2127357147885470087?a=orFKBalGKRAv6NNGxTU&s=46",
+      "x_url": null
     },
     {
       "id": "fb8fc03db0df",
