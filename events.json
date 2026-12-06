@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-04T04:35:32.402732+09:00",
+  "updated_at": "2026-12-06T09:12:02.556901+09:00",
   "events": [
     {
       "id": "fcbd4256f531",
@@ -14,19 +14,6 @@
       "region": "大垣(岐阜)",
       "venue": "ソフトピアジャパン・センタービル",
       "url": "https://www.iamas.ac.jp/news/ogaki_mini_maker_faire_2026/",
-      "x_url": null
-    },
-    {
-      "id": "c372f7e3cc1e",
-      "name": "Maker Faire Sarawak",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-12",
-      "date_text": "12/08-12/12",
-      "is_tentative": false,
-      "country": "Malaysia",
-      "region": "Kuching(マレーシア)",
-      "venue": "Plaza Merdeka Shopping Complex",
-      "url": "https://makeramai-website.vercel.app/",
       "x_url": null
     },
     {
@@ -106,6 +93,19 @@
       "venue": "キテミテマツド9F アートスポットまつど",
       "url": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027",
       "x_url": "https://x.com/NTmatsudo"
+    },
+    {
+      "id": "bbf77aa06a0e",
+      "name": "つくまた3",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "date_text": "2027/02/28",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "浅草橋(東京)",
+      "venue": "MOV KURAMAE",
+      "url": "https://necobit.github.io/tsukumata-web/",
+      "x_url": "https://x.com/2kumata"
     },
     {
       "id": "f422d7b4d1bf",
