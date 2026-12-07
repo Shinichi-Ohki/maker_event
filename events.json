@@ -4,19 +4,6 @@
   "updated_at": "2026-12-06T09:12:02.556901+09:00",
   "events": [
     {
-      "id": "fcbd4256f531",
-      "name": "Ogaki Mini Maker Faire 2026",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "date_text": "12/05-12/06",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "大垣(岐阜)",
-      "venue": "ソフトピアジャパン・センタービル",
-      "url": "https://www.iamas.ac.jp/news/ogaki_mini_maker_faire_2026/",
-      "x_url": null
-    },
-    {
       "id": "e4decc122d01",
       "name": "Maker Faire Shenzhen 2026",
       "start_date": "2026-12-12",

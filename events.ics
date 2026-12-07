@@ -4,16 +4,6 @@ PRODID:-//shinichi-ohki//Maker Event Generator//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:メイカーイベント一覧 (Upcoming Maker Events)
 BEGIN:VEVENT
-UID:fcbd4256f531@shinichi-ohki.github.io
-DTSTAMP:20261206T001202Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:Ogaki Mini Maker Faire 2026
-URL:https://www.iamas.ac.jp/news/ogaki_mini_maker_faire_2026/
-LOCATION:ソフトピアジャパン・センタービル\, 大垣(岐阜)\
- , Japan
-END:VEVENT
-BEGIN:VEVENT
 UID:e4decc122d01@shinichi-ohki.github.io
 DTSTAMP:20261206T001202Z
 DTSTART;VALUE=DATE:20261212
