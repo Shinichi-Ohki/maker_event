@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-06T09:12:02.556901+09:00",
+  "updated_at": "2026-12-08T15:07:59.250942+09:00",
   "events": [
     {
       "id": "e4decc122d01",
@@ -38,7 +38,7 @@
       "is_tentative": false,
       "country": "Japan",
       "region": "長野",
-      "venue": "長野県立長野図書館3階　信州・学び創造ラボ",
+      "venue": "長野県立長野図書館3階 信州・学び創造ラボ",
       "url": "https://few-wood-2b2.notion.site/3-335c4727cabe81d296eee962febef406",
       "x_url": null
     },
@@ -95,6 +95,19 @@
       "x_url": "https://x.com/2kumata"
     },
     {
+      "id": "fc7e29b26b1f",
+      "name": "電波文化祭 7.5",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "date_text": "2027/02/28",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "川崎(神奈川)",
+      "venue": "川崎市国際交流センター",
+      "url": "https://scrapbox.io/denpa/bunkasai",
+      "x_url": "https://x.com/denpabunkasai"
+    },
+    {
       "id": "f422d7b4d1bf",
       "name": "つくろか！４",
       "start_date": "2027-03-13",
@@ -143,8 +156,8 @@
       "country": "Japan",
       "region": "函館(北海道)",
       "venue": "函館市地域交流まちづくりセンター",
-      "url": "https://x.com/nthakodate/status/2127357147885470087?a=orFKBalGKRAv6NNGxTU&s=46",
-      "x_url": null
+      "url": "https://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027",
+      "x_url": "https://x.com/NTHakodate"
     },
     {
       "id": "fb8fc03db0df",
@@ -173,6 +186,19 @@
       "x_url": null
     },
     {
+      "id": "538bd653b5ad",
+      "name": "電波文化祭 8",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "date_text": "2027/05/23",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "入間(埼玉)",
+      "venue": "入間市産業文化センター",
+      "url": null,
+      "x_url": "https://x.com/denpabunkasai"
+    },
+    {
       "id": "4da6279e5628",
       "name": "NT金沢 2027",
       "start_date": "2027-06-26",
@@ -196,6 +222,19 @@
       "region": "ロサンゼルス(アメリカ)",
       "venue": "Central Library",
       "url": "https://losangeles.makerfaire.com/",
+      "x_url": null
+    },
+    {
+      "id": "41e13b1a72d6",
+      "name": "NT札幌 2027 (予定)",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-01",
+      "date_text": "2027/08/01",
+      "is_tentative": true,
+      "country": "Japan",
+      "region": "札幌(北海道)",
+      "venue": "札幌文化芸術交流センターSCARTS（会場利用申請中）",
+      "url": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027",
       "x_url": null
     },
     {
