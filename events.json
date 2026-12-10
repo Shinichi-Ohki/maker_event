@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-08T15:07:59.250942+09:00",
+  "updated_at": "2026-12-10T16:41:07.135620+09:00",
   "events": [
     {
       "id": "e4decc122d01",
@@ -67,6 +67,19 @@
       "venue": "東京ビッグサイト",
       "url": "https://www.comiket.co.jp/info-a/C109/C109Schedule.html",
       "x_url": "https://x.com/comiketofficial"
+    },
+    {
+      "id": "c2fb0519f9bf",
+      "name": "Maker Faire Kochi",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-06",
+      "date_text": "2027/02/05-2027/02/06",
+      "is_tentative": false,
+      "country": "India",
+      "region": "コチ(インド)",
+      "venue": "The Grounds @ Chakola Mill",
+      "url": "https://tinkerhub.org/events/MLTAE8R2UR/MakerFaire%20Kochi%202027",
+      "x_url": null
     },
     {
       "id": "6f116bffd6ba",
