@@ -1,21 +1,8 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-10T16:41:07.135620+09:00",
+  "updated_at": "2026-12-14T17:00:02.408253+09:00",
   "events": [
-    {
-      "id": "e4decc122d01",
-      "name": "Maker Faire Shenzhen 2026",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "date_text": "12/12-12/13",
-      "is_tentative": false,
-      "country": "China",
-      "region": "深圳(中国)",
-      "venue": "万科云城",
-      "url": "https://www.shenzhenmakerfaire.com/",
-      "x_url": null
-    },
     {
       "id": "ac0e1484d6a7",
       "name": "NT山城 2026",
@@ -119,6 +106,19 @@
       "venue": "川崎市国際交流センター",
       "url": "https://scrapbox.io/denpa/bunkasai",
       "x_url": "https://x.com/denpabunkasai"
+    },
+    {
+      "id": "bbcddaa222fe",
+      "name": "NT広島 2027",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "date_text": "2027/02/28",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "広島",
+      "venue": "広島駅南口地下広場",
+      "url": "https://nt-hiroshima.jp/",
+      "x_url": null
     },
     {
       "id": "f422d7b4d1bf",
