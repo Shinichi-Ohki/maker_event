@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-14T17:00:02.408253+09:00",
+  "updated_at": "2026-12-18T07:12:03.192084+09:00",
   "events": [
     {
       "id": "ac0e1484d6a7",
@@ -238,17 +238,17 @@
       "x_url": null
     },
     {
-      "id": "41e13b1a72d6",
-      "name": "NT札幌 2027 (予定)",
+      "id": "37d6dedfb88f",
+      "name": "NT札幌 2027",
       "start_date": "2027-08-01",
       "end_date": "2027-08-01",
       "date_text": "2027/08/01",
-      "is_tentative": true,
+      "is_tentative": false,
       "country": "Japan",
       "region": "札幌(北海道)",
       "venue": "札幌文化芸術交流センターSCARTS（会場利用申請中）",
       "url": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027",
-      "x_url": null
+      "x_url": "https://x.com/NT_Sapporo"
     },
     {
       "id": "384abe8fdd6e",
