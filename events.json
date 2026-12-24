@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-22T09:44:11.256088+09:00",
+  "updated_at": "2026-12-25T08:01:48.197234+09:00",
   "events": [
     {
       "id": "a73b589bbdfa",
@@ -15,6 +15,19 @@
       "venue": "東京ビッグサイト",
       "url": "https://www.comiket.co.jp/info-a/C109/C109Schedule.html",
       "x_url": "https://x.com/comiketofficial"
+    },
+    {
+      "id": "1dc9d27dd489",
+      "name": "ローカルAIに超向き合う展示会",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_text": "2027/01/09",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "東京",
+      "venue": "大崎ブライトコアホール",
+      "url": "https://forms.genai-expo.com/events/local-ai-vol3?intent=attend",
+      "x_url": null
     },
     {
       "id": "c2fb0519f9bf",
