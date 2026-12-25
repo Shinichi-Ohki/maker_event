@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-25T08:01:48.197234+09:00",
+  "updated_at": "2026-12-26T08:01:24.150754+09:00",
   "events": [
     {
       "id": "a73b589bbdfa",
@@ -54,6 +54,19 @@
       "venue": "キテミテマツド9F アートスポットまつど",
       "url": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027",
       "x_url": "https://x.com/NTmatsudo"
+    },
+    {
+      "id": "a9b86b22d3b6",
+      "name": "NT加賀 2027",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "date_text": "2027/02/20-2027/02/21",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "加賀(石川)",
+      "venue": "アビオシティ加賀",
+      "url": "https://x.com/ntkagainfo/status/2136449426126479489",
+      "x_url": null
     },
     {
       "id": "bbf77aa06a0e",
@@ -262,19 +275,6 @@
       "venue": "有明GYM-EX",
       "url": "https://x.com/make_jp/status/2096512398500749816",
       "x_url": "https://x.com/make_jp/"
-    },
-    {
-      "id": "a9b86b22d3b6",
-      "name": "NT加賀 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_text": "2027年1月中旬か2月中旬",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "加賀(石川)",
-      "venue": "アビオシティ加賀",
-      "url": null,
-      "x_url": null
     }
   ]
 }
