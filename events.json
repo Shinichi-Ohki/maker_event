@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-26T08:01:24.150754+09:00",
+  "updated_at": "2026-12-29T10:57:49.228164+09:00",
   "events": [
     {
       "id": "a73b589bbdfa",
@@ -67,6 +67,19 @@
       "venue": "アビオシティ加賀",
       "url": "https://x.com/ntkagainfo/status/2136449426126479489",
       "x_url": null
+    },
+    {
+      "id": "109dcf7cc0aa",
+      "name": "スイッチサイエンス大感謝祭 2027",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "date_text": "2027/02/21",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "東京",
+      "venue": "TKP飯田橋ビジネスセンターホール3A",
+      "url": "https://ssci.connpass.com/event/415766/",
+      "x_url": "https://x.com/ssci"
     },
     {
       "id": "bbf77aa06a0e",
