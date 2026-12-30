@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-29T10:57:49.228164+09:00",
+  "updated_at": "2026-12-31T08:42:01.831747+09:00",
   "events": [
     {
       "id": "a73b589bbdfa",
@@ -54,6 +54,19 @@
       "venue": "キテミテマツド9F アートスポットまつど",
       "url": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027",
       "x_url": "https://x.com/NTmatsudo"
+    },
+    {
+      "id": "6812488237f3",
+      "name": "ちっプリin横浜 2027",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "date_text": "2027/02/06",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "横浜(神奈川)",
+      "venue": "かながわ県民センター 展示場",
+      "url": "https://x.com/mataro37/status/2117587243355267152",
+      "x_url": null
     },
     {
       "id": "a9b86b22d3b6",
@@ -158,6 +171,19 @@
       "venue": "都立産業貿易センター 浜松町館 4階",
       "url": "https://event.keyket.jp/tokyo-2027/teaser",
       "x_url": "https://x.com/keyket_jp"
+    },
+    {
+      "id": "3269cf420d51",
+      "name": "秋葉原ロボットほこ天 2027",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "date_text": "2027/04/10",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "秋葉原",
+      "venue": "秋葉原UDX",
+      "url": "https://robostadion.com/arh2027/",
+      "x_url": null
     },
     {
       "id": "1f13769af51b",
