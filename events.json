@@ -1,21 +1,8 @@
 {
   "schema_version": 1,
   "site": "https://shinichi-ohki.github.io/maker_event/",
-  "updated_at": "2026-12-31T08:42:01.831747+09:00",
+  "updated_at": "2027-01-02T08:47:40.538471+09:00",
   "events": [
-    {
-      "id": "a73b589bbdfa",
-      "name": "コミックマーケット109",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-31",
-      "date_text": "12/29-12/31",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "東京",
-      "venue": "東京ビッグサイト",
-      "url": "https://www.comiket.co.jp/info-a/C109/C109Schedule.html",
-      "x_url": "https://x.com/comiketofficial"
-    },
     {
       "id": "1dc9d27dd489",
       "name": "ローカルAIに超向き合う展示会",
@@ -78,8 +65,8 @@
       "country": "Japan",
       "region": "加賀(石川)",
       "venue": "アビオシティ加賀",
-      "url": "https://x.com/ntkagainfo/status/2136449426126479489",
-      "x_url": null
+      "url": "https://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027",
+      "x_url": "https://x.com/ntkagainfo/"
     },
     {
       "id": "109dcf7cc0aa",
@@ -106,19 +93,6 @@
       "venue": "MOV KURAMAE",
       "url": "https://necobit.github.io/tsukumata-web/",
       "x_url": "https://x.com/2kumata"
-    },
-    {
-      "id": "fc7e29b26b1f",
-      "name": "電波文化祭 7.5",
-      "start_date": "2027-02-28",
-      "end_date": "2027-02-28",
-      "date_text": "2027/02/28",
-      "is_tentative": false,
-      "country": "Japan",
-      "region": "川崎(神奈川)",
-      "venue": "川崎市国際交流センター",
-      "url": "https://scrapbox.io/denpa/bunkasai",
-      "x_url": "https://x.com/denpabunkasai"
     },
     {
       "id": "bbcddaa222fe",
@@ -158,6 +132,19 @@
       "venue": "アオーレ長岡",
       "url": "https://makers-nagaoka.jp/%e3%83%a1%e3%82%a4%e3%82%ab%e3%83%bc%e3%82%ba%e3%81%aa%e3%81%8c%e3%81%8a%e3%81%8b%e3%81%be%e3%81%a4%e3%82%8a2027%e3%80%80%e5%8b%9f%e9%9b%86%e9%96%8b%e5%a7%8b%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
       "x_url": null
+    },
+    {
+      "id": "fc7e29b26b1f",
+      "name": "電波文化祭 7.5",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-22",
+      "date_text": "2027/03/22",
+      "is_tentative": false,
+      "country": "Japan",
+      "region": "川崎(神奈川)",
+      "venue": "川崎市国際交流センター",
+      "url": "https://scrapbox.io/denpa/bunkasai7.5",
+      "x_url": "https://x.com/denpabunkasai"
     },
     {
       "id": "9cec964bd239",
@@ -247,7 +234,7 @@
       "country": "Japan",
       "region": "入間(埼玉)",
       "venue": "入間市産業文化センター",
-      "url": null,
+      "url": "https://scrapbox.io/denpa/bunkasai8",
       "x_url": "https://x.com/denpabunkasai"
     },
     {
